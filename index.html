@@ -9959,7 +9959,7 @@
         ],
       };
       function addRows() {
-        const name = document.getElementById("name").value;
+        const name = document.getElementById("name").value.trim();
         const tbody = document.getElementById("tbody");
         tbody.innerHTML = "";
         const data = names[name];
